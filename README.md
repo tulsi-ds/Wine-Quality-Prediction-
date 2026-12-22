@@ -1,4 +1,4 @@
-# OIBSIP_dataanalystics_task3: Wine Quality Prediction
+#  Wine Quality Prediction
 
 ## 📌 Objective
 Build and compare multiple machine learning classification models to predict wine quality (`good` vs. `bad`) based on physicochemical properties, identifying the strongest chemical predictors of high-quality wine.
